@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #F5EBDD;
+    color: #333;
+}
+body {
+    margin: 0;
+    padding: 0;
+
+    background-image:
+        linear-gradient(rgba(245, 235, 221, 0.82), rgba(245, 235, 221, 0.82)),
+        url("images/nobar.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header {
+    background-color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 4px solid #A52A2A;
+}
+
+header h1 {
+    color: #A52A2A;
+    font-size: 42px;
+    letter-spacing: 5px;
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #777;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.menu-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.menu-section h2 {
+    text-align: center;
+    color: #A52A2A;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.category-title {
+    text-align: center;
+    color: #A52A2A;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.item {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: translateY(-6px);
+}
+
+.item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.item h3 {
+    color: #A52A2A;
+    font-size: 22px;
+    margin-top: 18px;
+}
+
+.item p {
+    color: #888;
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+footer {
+    background-color: #A52A2A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .item img {
+        height: 130px;
+    }
+}
